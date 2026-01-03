@@ -1950,13 +1950,13 @@
     "message": "Anmelden"
   },
   "panel_unsubscribed_card_description": {
-    "message": "Bitte abonnieren Sie einen Plan oder aktivieren Sie die Testversion um die dotb-Erweiterung verwenden zu können."
+    "message": "Starten Sie mit einer kostenlosen Testphase und entdecken Sie dotb in Ruhe."
   },
   "panel_unsubscribed_card_description_2": {
-    "message": "Wenn Sie abonniert sind, können Sie versuchen sich abzumelden und dann wieder anzumelden. Wenn das Problem weiterhin besteht, wenden Sie sich an den Support."
+    "message": "Bereits abonniert? Bitte abmelden und erneut anmelden oder den Support kontaktieren, falls das Problem bestehen bleibt."
   },
   "panel_unsubscribed_vinted_card_login": {
-    "message": "Abonnieren"
+    "message": "Test starten"
   },
   "panel_unsubscribed_vinted_card_logout": {
     "message": "Abmelden"

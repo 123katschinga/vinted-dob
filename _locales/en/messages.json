@@ -1950,13 +1950,13 @@
     "message": "Login"
   },
   "panel_unsubscribed_card_description": {
-    "message": "Please subscribe to a plan or activate the trial to be able to use the dotb extension."
+    "message": "Start with a free trial to explore dotb at your own pace."
   },
   "panel_unsubscribed_card_description_2": {
-    "message": "If you are subscribed, you can try to logout then log in again. If the problem persists contact support."
+    "message": "Already subscribed? Try logging out and back in, or contact support if the issue persists."
   },
   "panel_unsubscribed_vinted_card_login": {
-    "message": "Subscribe"
+    "message": "Start trial"
   },
   "panel_unsubscribed_vinted_card_logout": {
     "message": "Logout"
